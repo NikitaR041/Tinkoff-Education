@@ -10,5 +10,10 @@ package com.example.myfirstproject
 
 fun main(){
     // TODO здесь нужно создать объект своего класса и вызывать у него методы haveLunch() и goHome()
+    var myObject1 = Cook()
+    myObject1.work() //Метод work унаследован от родительского класса Employee
+    myObject1.haveLunch() //Переопрееленный метод от родительского класса Employee
+    myObject1.goHome() //Переопрееленный метод от родительского класса Employee
+    myObject1.sayJustDoIt() //Собственный метод класа Cook
 }
 

@@ -15,6 +15,7 @@ open class Employee {
     }
 }
 
+//По-хорошему перечисленные ниже классы нужно отделить по-каждому файлу
 class Programmer() : Employee() {
     override fun haveLunch() {
         super.haveLunch()
@@ -26,11 +27,24 @@ class Designer : Employee() {
         println("Иду на обед в 15.00")
     }
 }
-
-
 class Teamlead : Employee() {
     override fun haveLunch() {
         println("Сегодня пропущу обед")
+    }
+}
+class Cook : Employee() {
+    override fun haveLunch() {
+        println("А я попозже поем, нужно накормить моих ребят!")
+    }
+    override fun goHome() {
+        println("Ухожу на работу после того, как все покушают %)")
+    }
+    //Собственный метод
+    fun sayJustDoIt(){
+        val arraySay = arrayOf("Ты сможешь это сделать!","Съешь все мои поварешки!","Я тебя люблю!")
+        for (elem in arraySay){
+            println(elem)
+        }
     }
 }
 
